@@ -1,16 +1,47 @@
-## Hi there 👋
+💫 About Me:
+Hi there, I’m Sumeet 👋
 
-<!--
-**sumeet200418/sumeet200418** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Fresher Software Developer actively looking for full-time opportunities to kickstart my career!
 
-Here are some ideas to get you started:
+- 💻 I specialize in Java backend development
+- 🌱 Currently sharpening my skills in Spring Boot & Spring Security
+- 💬 Ask me about Java, Spring Boot, Hibernate, SQL
+- 📫 Reach me at: sumeetsantoshbhande@gmail.com
+- 🚀 Open to opportunities — feel free to connect if you’re hiring freshers!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+Languages & Core
+Java
+SQL
+
+Backend
+Spring Boot
+Spring Security
+Hibernate
+JDBC
+
+Frontend
+HTML5
+CSS3
+JavaScript
+
+### 🔗 Connect with me
+LinkedIn
+Gmail
+
+### 📊 GitHub Stats
+Sumeet's GitHub stats
+Top Languages
+🌐 Socials:
+Bluesky Behance [Facebook](https://facebook.com/Sumeet Bhande) LinkedIn [Mastodon](https://mastodon.social/@Sumeet Santosh Bhande) email
+
+💻 Tech Stack:
+JavaFX JWT React Apache Tomcat Hibernate MySQL Git GitHub Postman Spring CSS3 Java HTML5 JavaScript
+
+📊 GitHub Stats:
+
+
+
+
+
